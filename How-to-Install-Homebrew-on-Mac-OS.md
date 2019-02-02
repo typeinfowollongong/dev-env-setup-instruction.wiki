@@ -13,9 +13,10 @@
 3. Enter the administrator password (required by sudo execution) to begin installation
 4. After finished off the installation, press for help information `brew help`
 
-# How to Install Nodejs and nom through Home-brew on Mac OS
+# How to Install Nodejs and npm through Home-brew on Mac OS
 1. Open the “Terminal” application
 2. Enter command into terminal by `brew install node`
-3. 
-
-
+3. After installation, enter command to check Node and npm 
+`node -v`
+`npm -v`
+4. 
