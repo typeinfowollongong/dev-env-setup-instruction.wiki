@@ -1,0 +1,21 @@
+# How to Install Command Line Tools on the Mac
+1. Open the “Terminal” application, found in /Applications/Utilities/
+2. Enter the following command into a single line of the terminal: 
+`xcode-select --install`
+3. A software update popup window will appear that asks: “The xcode-select command requires the command line developer tools. Would you like to install the tools now?” Click “**Install**”, then agree to the Terms of Service when requested
+4. What Installs with Command Line Tools and Where
+`/Library/Developer/CommandLineTools/`
+
+# How to Install Homebrew on Mac OS
+1. Open the “Terminal” application, found in /Applications/Utilities/
+2. Enter the following command into a single line of the terminal: 
+`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+3. Enter the administrator password (required by sudo execution) to begin installation
+4. After finished off the installation, press for help information `brew help`
+
+# How to Install Nodejs and nom through Home-brew on Mac OS
+1. Open the “Terminal” application
+2. Enter command into terminal by `brew install node`
+3. 
+
+
