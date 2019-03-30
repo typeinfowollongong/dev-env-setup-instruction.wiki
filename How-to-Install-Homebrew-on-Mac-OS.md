@@ -29,4 +29,6 @@
 `export XAMPP_HOME=/Applications/XAMPP`
 `export PATH=${XAMPP_HOME}/bin:${PATH}`
 `export PATH`
-5. 
+5. press Ctr+O to save and Ctr+X to quit.
+6. enter which PHP, it will show the 
+'/Applications/XAMPP/bin/php'
